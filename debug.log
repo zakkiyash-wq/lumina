@@ -1,0 +1,19 @@
+Request received: {"message":"hi","apiKey":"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"}
+Response Code: 200
+Repsponse: 
+         
+
+         
+{"id":"gen-1767870330-TlDgOVNA33tz8Ff720Fo","provider":"DeepInfra","model":"mistralai/mistral-7b-instruct:free","object":"chat.completion","created":1767870330,"choices":[{"logprobs":null,"finish_reason":"stop","native_finish_reason":"stop","index":0,"message":{"role":"assistant","content":" <s> ","refusal":null,"reasoning":null}}],"usage":{"prompt_tokens":77,"completion_tokens":7,"total_tokens":84,"cost":0,"is_byok":false,"prompt_tokens_details":{"cached_tokens":0,"audio_tokens":0,"video_tokens":0},"cost_details":{"upstream_inference_cost":null,"upstream_inference_prompt_cost":0,"upstream_inference_completions_cost":0},"completion_tokens_details":{"reasoning_tokens":0,"image_tokens":0}}}
+Request received: {"message":"halo","apiKey":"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"}
+Response Code: 404
+Repsponse: {"error":{"message":"No endpoints found for google/gemma-2-9b-it:free.","code":404},"user_id":"user_37yKWLGxHvcRJxDbTinrtljjiKR"}
+Request received: {"message":"halo","apiKey":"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"}
+Response Code: 200
+Repsponse: 
+         
+
+         
+
+         
+{"id":"gen-1767870573-hMaPgx3EmOu5BjPGVzsX","provider":"Google","model":"google/gemini-2.0-flash-exp:free","object":"chat.completion","created":1767870574,"choices":[{"logprobs":null,"finish_reason":"stop","native_finish_reason":"STOP","index":0,"message":{"role":"assistant","content":"Halo! Selamat datang di konsultasi kecantikan hari ini. Ada yang bisa saya bantu? Apakah Anda memiliki pertanyaan tentang rutinitas perawatan kulit, mencari saran untuk tampilan makeup tertentu, atau memerlukan rekomendasi produk? Dengan senang hati saya akan memberikan panduan yang Anda butuhkan. Beritahu saya apa yang ada di pikiran Anda! 💄✨\n","refusal":null,"reasoning":null,"annotations":[]}}],"usage":{"prompt_tokens":63,"completion_tokens":70,"total_tokens":133,"cost":0,"is_byok":false,"prompt_tokens_details":{"cached_tokens":0,"audio_tokens":0,"video_tokens":0},"cost_details":{"upstream_inference_cost":null,"upstream_inference_prompt_cost":0,"upstream_inference_completions_cost":0},"completion_tokens_details":{"reasoning_tokens":0,"image_tokens":0}}}
